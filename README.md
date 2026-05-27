@@ -1,3 +1,17 @@
+HOW TO SETUP 
+# 1. CLONE OR DOWNLOAD THE FOLDER 
+
+# 2. Install dependencies
+npm install
+
+# 3. Start dev server
+npm run dev
+
+
+
+
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
